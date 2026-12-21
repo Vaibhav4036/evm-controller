@@ -62,7 +62,7 @@ The design was simulated in Xilinx Vivado using a dedicated Verilog testbench. T
 
 The following waveform shows the simulation results of the EVM controller using Xilinx Vivado.
 
-![EVM Controller Simulation](evm-simulation-waveform.png)
+![EVM Controller Simulation](waveform.png)
 
 ## Project Structure
 
